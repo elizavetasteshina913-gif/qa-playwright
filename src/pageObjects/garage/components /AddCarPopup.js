@@ -1,5 +1,5 @@
 import BaseComponent from "../../BaseComponent.js";
-import { expect, test } from "@playwright/test";
+import { test } from "@playwright/test";
 
 export default class AddCarPopup extends BaseComponent {
   constructor(page) {
